@@ -1,4 +1,4 @@
-## Shake Alarm Clock: Privacy policy
+## Shot Clock: Privacy policy
 
 Welcome to the Shot Clock app for Android!
 
@@ -15,4 +15,4 @@ All data—including your settings, timer preferences, and the screenshots thems
 
 <hr style="border:1px solid gray">
 
-If you have any questions regarding how this app protects your privacy, or want clarification on why a specific permission is needed, please send me an email at phpduy.tech@g.
+If you have any questions regarding how this app protects your privacy, or want clarification on why a specific permission is needed, please send me an email at phpduy.tech@gmail.com
